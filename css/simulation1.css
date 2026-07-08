@@ -1,0 +1,16 @@
+
+body{margin:0;font-family:Arial,sans-serif;background:#f5f7fb}
+header{display:flex;justify-content:space-between;align-items:center;padding:15px 30px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.logo{font-weight:bold;color:#2563eb;font-size:24px}
+.progress{width:250px;height:10px;background:#ddd;border-radius:10px;overflow:hidden}
+#bar{height:100%;width:12%;background:#2563eb;transition:.3s}
+.progress-wrap{display:flex;align-items:center;gap:10px}
+.container{display:flex;padding:30px;gap:20px}
+.mentor{width:260px;background:#fff;padding:20px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.card{flex:1;background:#fff;padding:30px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.08);min-height:450px}
+.nav{margin-top:30px;display:flex;justify-content:space-between}
+button{padding:12px 24px;border:none;border-radius:8px;background:#2563eb;color:#fff;cursor:pointer}
+button:disabled{background:#999}
+.option{display:block;padding:12px;margin:10px 0;border:1px solid #ddd;border-radius:8px;cursor:pointer}
+.option:hover{background:#eef5ff}
+textarea{width:100%;height:120px}
